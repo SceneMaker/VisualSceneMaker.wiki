@@ -12,7 +12,7 @@ Visual Scene Maker is a visual authoring approach for virtual character applicat
 
 The User Manual instructs on how to download and use Visual Scene maker.
 
-The [Developers Manual](Developers-Manual.md) instructs on how to contribute to the Visual Scene Maker code base.
+The [Developers Manual](Developers-Manual) instructs on how to contribute to the Visual Scene Maker code base.
 
 ## Download
 
