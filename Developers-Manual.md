@@ -14,9 +14,7 @@ TODO
 
 ## Maintaining Documentation
 
-We maintain the documentation of Visual Scene Maker through the code repository Wiki pages.
-
-* Link to the wiki page: <https://github.com/SceneMaker/VisualSceneMaker/wiki>
+We maintain the documentation of Visual Scene Maker through the code repository Wiki pages (<https://github.com/SceneMaker/VisualSceneMaker/wiki>).
 
 The documentation language is hence MarkDown: <https://daringfireball.net/projects/markdown/syntax>
 
