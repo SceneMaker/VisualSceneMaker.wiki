@@ -12,7 +12,7 @@ TODO
 
 TODO
 
-## Maintaining Documentation
+## Maintaining the Documentation
 
 We maintain the documentation of Visual Scene Maker through the code repository Wiki pages (<https://github.com/SceneMaker/VisualSceneMaker/wiki>).
 
