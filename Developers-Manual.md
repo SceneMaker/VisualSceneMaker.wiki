@@ -18,8 +18,13 @@ We maintain the documentation of Visual Scene Maker through the code repository 
 
 The documentation language is hence MarkDown: <https://daringfireball.net/projects/markdown/syntax>
 
-The suggested way for adding significant contributions to the documentation is by cloning the wiki on your local computer, editing everything locally, and the commit/push back to the repository.
+The suggested way for adding significant contributions (text, images, and other binary stuff) to the documentation is by cloning the wiki on your local computer, editing everything locally, and the commit/push back to the repository.
 
-    https://github.com/SceneMaker/VisualSceneMaker.wiki.git
+    git clone https://github.com/SceneMaker/VisualSceneMaker.wiki.git
+    mkdir images. # if needed
+    ... edit your stuff, add images
+    git add images newpage.md
+    git commit -m 'added tons of docs'
+    git push
 
-Suggested tools are Visual Studio Code (<https://code.visualstudio.com/>) plus the markdownlint extension (<https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint>).
+The suggested tool for editing MarkDown is Visual Studio Code (<https://code.visualstudio.com/>) plus the markdownlint extension (<https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint>).
