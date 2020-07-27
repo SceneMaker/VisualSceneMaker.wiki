@@ -21,7 +21,8 @@ The documentation language is hence MarkDown: <https://daringfireball.net/projec
 The suggested way for adding significant contributions (text, images, and other binary stuff) to the documentation is by cloning the wiki on your local computer, editing everything locally, and the commit/push back to the repository.
 
     git clone https://github.com/SceneMaker/VisualSceneMaker.wiki.git
-    mkdir images. # if needed
+    cd VisualSceneMaker.wiki
+    mkdir images # if needed
     ... edit your stuff, add images
     git add images newpage.md
     git commit -m 'added tons of docs'
