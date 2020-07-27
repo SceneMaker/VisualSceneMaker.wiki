@@ -24,6 +24,7 @@ The suggested way for adding significant contributions (text, images, and other 
     cd VisualSceneMaker.wiki
     mkdir images # if needed
     ... edit your stuff, add images
+    git pull
     git add images newpage.md
     git commit -m 'added tons of docs'
     git push
