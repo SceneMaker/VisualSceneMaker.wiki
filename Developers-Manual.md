@@ -2,11 +2,21 @@
 
 ## Setting up the development environment
 
-TODO
+- The suggested IDE for working with the VSM is [IntelliJ Idea](https://www.jetbrains.com/idea/).
+- IntelliJ should come bundled with JDK 11, which is required for working with VSM. If it doesn't, install the JDK from [here](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) or your preferred package repository.
+- Clone the VSM repository using `git clone https://github.com/SceneMaker/VisualSceneMaker.git` .
 
 ## Compiling and running
 
-TODO
+- The VSM uses `gradle` as its build tool. In the project root folder, you can find the build file `build.gradle`. IntelliJ should detect this automatically.
+- Navigate to the gradle tool window. You should see the `VisualSceneMaker` gradle project, with a list of tasks. You can build a Java executable of the Visual Scene Maker with the task `Tasks -> build -> jar`. 
+![gradle build task location](images/gradle_task.png)
+- The VSM executable is located in the folder `build->libs` 
+![VSM jar location](images/gradle_jar_location.png)
+- You can create a Run Configuration in IntelliJ. In the menu bar at the top, navigate to `Run -> Edit Configurations`. Press the `+` button in the top left of the window and select `JAR Application`. On the right, set the `Path to JAR` option to the location of the executable created above, e.g. `/path/to/repo/VSM/build/libs/VisualSceneMaker-4.0.1-master-5b94704-dirty.jar`.
+![jar run configuration](images/intellij_run_config.png)
+- You can now execute the VSM by selecting this run configuration in the drop down menu at the top and pressing the run button.
+
 
 ## Writing an Extension for Visual Scene Maker
 

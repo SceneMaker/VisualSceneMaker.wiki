@@ -2,7 +2,9 @@
 
 ## Download and install
 
-TODO
+- Make sure you have `Java 11` installed; you can find it [here](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html).
+- Download the current release version of Visual Scene Maker from [here](https://github.com/SceneMaker/VisualSceneMaker/releases), in form of a `.jar` file.
+- You can execute the Visual Scene Maker by double-clicking on the `.jar` file. If that doesn't work, you can also start it from a terminal. Open a terminal, navigate to the folder containing the downloaded file, and enter the command `java -jar VisualSceneMaker-4.0.1.jar`.
 
 ## Philosophy and Terminology
 
