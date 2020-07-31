@@ -9,13 +9,26 @@
 ## Compiling and running
 
 - The VSM uses `gradle` as its build tool. In the project root folder, you can find the build file `build.gradle`. IntelliJ should detect this automatically.
-- Navigate to the gradle tool window. You should see the `VisualSceneMaker` gradle project, with a list of tasks. You can build a Java executable of the Visual Scene Maker with the task `Tasks -> build -> jar`. 
+- Navigate to the gradle tool window. You should see the `VisualSceneMaker` gradle project, with a list of tasks. You can build a Java executable of the Visual Scene Maker with the task `Tasks -> build -> build`. 
 ![gradle build task location](images/gradle_task.png)
 - The VSM executable is located in the folder `build->libs` 
 ![VSM jar location](images/gradle_jar_location.png)
-- You can create a Run Configuration in IntelliJ. In the menu bar at the top, navigate to `Run -> Edit Configurations`. Press the `+` button in the top left of the window and select `JAR Application`. On the right, set the `Path to JAR` option to the location of the executable created above, e.g. `/path/to/repo/VSM/build/libs/VisualSceneMaker-4.0.1-master-5b94704-dirty.jar`.
+- You can create a Run Configuration in IntelliJ. In the menu bar at the top, navigate to `Run -> Edit Configurations`. Press the `+` button in the top left of the window and select `JAR Application`. On the right, set the `Path to JAR` option to the location of the executable created above, e.g. `/path/to/repo/VSM/build/libs/VisualSceneMaker-4.0.1-master-5b94704-dirty.jar`.  
+Alternatively you can find the jar in the file tree and right click->launch
 ![jar run configuration](images/intellij_run_config.png)
 - You can now execute the VSM by selecting this run configuration in the drop down menu at the top and pressing the run button.
+
+### running with extended logging
+To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are
+- OFF
+- SEVERE
+- WARNING
+- INFO
+- CONFIG
+- FINE
+- FINER
+- FINEST
+- ALL
 
 
 ## Writing an Extension for Visual Scene Maker
