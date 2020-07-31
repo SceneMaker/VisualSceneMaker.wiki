@@ -33,7 +33,42 @@ To keep the console output clean VSM does not ouput all log messages by default.
 
 ## Writing an Extension for Visual Scene Maker
 
-TODO
+To create an extension for VSM please create a new gradle subproject in `plugins`, add it to `settings.gradle` (`include 'plugins:<name>`) and `build.gradle` (in dependencies: `compile project(":plugins:<yourname>")`). This is important to track dependencies, as extensions can introduce a lot of dependencies to the project.
+
+Inside your subproject create a class that extends the class `ActivityExecutor`. Your IDE or compiler will ask you to implement the following methods.
+
+```
+package de.dfki.vsm.xtension.charamelWs;
+
+import de.dfki.vsm.runtime.activity.AbstractActivity;
+import de.dfki.vsm.runtime.activity.executor.ActivityExecutor;
+
+public class test extends ActivityExecutor {
+    @Override
+    public String marker(long id) {
+        return null;
+    }
+
+    @Override
+    public void execute(AbstractActivity activity) {
+
+    }
+
+    @Override
+    public void launch() {
+
+    }
+
+    @Override
+    public void unload() {
+
+    }
+}
+```
+The methods launch and unload will be called when the extension is started. Use them to set up any background services you may need, such as network connections, external programs to communicate with or sensors.
+
+The execute method will be called when your plugin gets activated by the scenescript. The passed activity will provide `getName()` and `getActor()` which will return which activity has been activated and which character(instance of your extension) has activated it.
+TODO more information about the activities
 
 ## Maintaining the Documentation
 
