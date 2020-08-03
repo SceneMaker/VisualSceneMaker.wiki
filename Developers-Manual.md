@@ -21,8 +21,9 @@ Alternatively you can find the jar in the file tree and right click->launch
 ### Troubleshooting
 
 In case of a java.lang.UnsupportedClassVersionError upon importing the project the Gradle JVM needs to be set to Java 11 under Gradle settings.
+![grade settings](images/GradleSettings.jpg)
 
-### running with extended logging
+### Running with extended logging
 To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are
 - OFF
 - SEVERE
