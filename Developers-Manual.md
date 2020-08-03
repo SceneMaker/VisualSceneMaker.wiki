@@ -18,6 +18,10 @@ Alternatively you can find the jar in the file tree and right click->launch
 ![jar run configuration](images/intellij_run_config.png)
 - You can now execute the VSM by selecting this run configuration in the drop down menu at the top and pressing the run button.
 
+### Troubleshooting
+
+In case of a java.lang.UnsupportedClassVersionError upon importing the project the Gradle JVM needs to be set to Java 11 under Gradle settings.
+
 ### running with extended logging
 To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are
 - OFF
