@@ -105,7 +105,7 @@ The suggested tool for editing MarkDown is Visual Studio Code (<https://code.vis
 
 # Additional resources
 
-- [SceneMaker Master's Thesis (2009)](Scenemaker-Msc-Thesis-Mehlmann.pdf)
+- [SceneMaker Master's Thesis (2009)](resources/Scenemaker\-Msc\-Thesis\-Mehlmann.pdf)
   - contains overview of the architecture and the motivation behind certain design choices
   - since it is 11 years old at this point, the technical details have changed at various points, e.g. small changes in the SceneScript language
 
