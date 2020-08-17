@@ -9,17 +9,6 @@
 
 The VSM uses `gradle` as its build tool. In the project root folder, you can find the build file `build.gradle`. IntelliJ detects this automatically and downloads all the needed dependencies at first build.
 
-## Building a new release
-
-- Update the version of the release in:
-  - `build.gradle`
-  - `src/main/resources/res/version.ini`
-  - Please, follow rules from [Semantic Versioning](https://semver.org/) and [Managing releases in a repository](https://docs.github.com/en/github/administering-a-repository/managing-releases-in-a-repository).
-- Navigate to the gradle tool window (tiny elefant icon). From the `VisualSceneMaker` gradle project, follow the hierarchy of Tasks and locate `Tasks -> build -> build`.
-  - ![gradle build task location](images/gradle_task.png)
-- _Double click_ to start the building process.
-- The VSM executable is located in the folder `build->libs`
-  - ![VSM jar location](images/gradle_jar_location.png)
 
 ## Running from within the editor
 
@@ -86,6 +75,18 @@ The methods launch and unload will be called when the extension is started. Use 
 
 The execute method will be called when your plugin gets activated by the scenescript. The passed activity will provide `getName()` and `getActor()` which will return which activity has been activated and which character(instance of your extension) has activated it.
 TODO more information about the activities
+
+## Building a new release
+
+- Update the version of the release in:
+  - `build.gradle`
+  - `src/main/resources/res/version.ini`
+  - Please, follow rules from [Semantic Versioning](https://semver.org/) and [Managing releases in a repository](https://docs.github.com/en/github/administering-a-repository/managing-releases-in-a-repository).
+- Navigate to the gradle tool window (tiny elefant icon). From the `VisualSceneMaker` gradle project, follow the hierarchy of Tasks and locate `Tasks -> build -> build`.
+  - ![gradle build task location](images/gradle_task.png)
+- _Double click_ to start the building process.
+- The VSM executable is located in the folder `build->libs`
+  - ![VSM jar location](images/gradle_jar_location.png)
 
 ## Maintaining the Documentation
 
