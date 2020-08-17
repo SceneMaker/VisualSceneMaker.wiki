@@ -23,9 +23,8 @@ The VSM uses `gradle` as its build tool. In the project root folder, you can fin
 
 ## Running from within the editor
 
-- You can create a Run Configuration in IntelliJ. In the menu bar at the top, navigate to `Run -> Edit Configurations...`. Press the `+` button in the top left of the window and select `JAR Application`. On the right, set the `Path to JAR` option to the location of the executable created above, e.g. `/path/to/repo/VSM/build/libs/VisualSceneMaker-4.0.1-master-5b94704-dirty.jar`.
-  - ![jar run configuration](images/intellij_run_config.png)
-- You can now execute the VSM by selecting this run configuration in the drop down menu at the top and pressing the run button.
+- In IntelliJ you can launch VSM from the `Scenemaker3 main` method. You can navigate to the class and click the green arrow next to the method. The run configuration should look like this.
+![running from the editor](images/intellij_launch.png)
 
 ### Troubleshooting
 
