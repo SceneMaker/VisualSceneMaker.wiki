@@ -11,6 +11,10 @@ The VSM uses `gradle` as its build tool. In the project root folder, you can fin
 
 ## Building a new release
 
+- Update the version of the release in:
+  - `build.gradle`
+  - `src/main/resources/res/version.ini`
+  - Please, follow rules as in [Semantic Versioning](https://semver.org/) and [Managing releases in a repository](https://docs.github.com/en/github/administering-a-repository/managing-releases-in-a-repository).
 - Navigate to the gradle tool window (tiny elefant icon). From the `VisualSceneMaker` gradle project, follow the hierarchy of Tasks and locate `Tasks -> build -> build`.
   - ![gradle build task location](images/gradle_task.png)
 - _Double click_ to start the building process.
@@ -29,8 +33,10 @@ In case of a java.lang.UnsupportedClassVersionError upon importing the project t
 
 ![grade settings](images/GradleSettings.jpg)
 
+
 ### Running with extended logging
-To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are
+
+To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are:
 - OFF
 - SEVERE
 - WARNING
