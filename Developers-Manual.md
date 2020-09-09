@@ -9,19 +9,11 @@
 
 The VSM uses `gradle` as its build tool. In the project root folder, you can find the build file `build.gradle`. IntelliJ detects this automatically and downloads all the needed dependencies at first build.
 
-## Building a new release
-
-- Navigate to the gradle tool window (tiny elefant icon). From the `VisualSceneMaker` gradle project, follow the hierarchy of Tasks and locate `Tasks -> build -> build`.
-  - ![gradle build task location](images/gradle_task.png)
-- _Double click_ to start the building process.
-- The VSM executable is located in the folder `build->libs`
-  - ![VSM jar location](images/gradle_jar_location.png)
 
 ## Running from within the editor
 
-- You can create a Run Configuration in IntelliJ. In the menu bar at the top, navigate to `Run -> Edit Configurations...`. Press the `+` button in the top left of the window and select `JAR Application`. On the right, set the `Path to JAR` option to the location of the executable created above, e.g. `/path/to/repo/VSM/build/libs/VisualSceneMaker-4.0.1-master-5b94704-dirty.jar`.
-  - ![jar run configuration](images/intellij_run_config.png)
-- You can now execute the VSM by selecting this run configuration in the drop down menu at the top and pressing the run button.
+- In IntelliJ you can launch VSM from the `Scenemaker3 main` method. You can navigate to the class and click the green arrow next to the method. The run configuration should look like this.
+![running from the editor](images/intellij_launch.png)
 
 ### Troubleshooting
 
@@ -29,8 +21,10 @@ In case of a java.lang.UnsupportedClassVersionError upon importing the project t
 
 ![grade settings](images/GradleSettings.jpg)
 
+
 ### Running with extended logging
-To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are
+
+To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are:
 - OFF
 - SEVERE
 - WARNING
@@ -44,6 +38,18 @@ To keep the console output clean VSM does not ouput all log messages by default.
 ## Writing an Extension for Visual Scene Maker
 
 For instructions on how to write an extension, please see the dedicated manual: [Writing an Extension](Writing-an-Extension.md)
+
+## Building a new release
+
+- Update the version of the release in:
+  - `build.gradle`
+  - `src/main/resources/res/version.ini`
+  - Please, follow rules from [Semantic Versioning](https://semver.org/) and [Managing releases in a repository](https://docs.github.com/en/github/administering-a-repository/managing-releases-in-a-repository).
+- Navigate to the gradle tool window (tiny elefant icon). From the `VisualSceneMaker` gradle project, follow the hierarchy of Tasks and locate `Tasks -> build -> build`.
+  - ![gradle build task location](images/gradle_task.png)
+- _Double click_ to start the building process.
+- The VSM executable is located in the folder `build->libs`
+  - ![VSM jar location](images/gradle_jar_location.png)
 
 ## Maintaining the Documentation
 
@@ -65,3 +71,14 @@ The suggested way for adding significant contributions (text, images, and other 
     git push
 
 The suggested tool for editing MarkDown is Visual Studio Code (<https://code.visualstudio.com/>) plus the markdownlint extension (<https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint>).
+
+# Additional resources
+
+- [SceneMaker Master's Thesis (2009)](resources/Scenemaker\-Msc\-Thesis\-Mehlmann.pdf)
+  - contains overview of the architecture and the motivation behind certain design choices
+  - since it is 11 years old at this point, the technical details have changed at various points, e.g. small changes in the SceneScript language
+
+- [SceneMaker paper (2011)](resources/SceneMaker.pdf)
+
+- [VisualSceneMaker paper (2011)](resources/VisualSceneMaker.pdf)
+
