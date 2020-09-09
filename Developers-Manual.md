@@ -51,6 +51,59 @@ For instructions on how to write an extension, please see the dedicated manual: 
 - The VSM executable is located in the folder `build->libs`
   - ![VSM jar location](images/gradle_jar_location.png)
 
+## Using the VisualSceneMaker in a Java application.
+
+Basically there are 2 ways how to employ the VisualSceneMaker in an existing Java application.
+
+### VisualSceneMaker Editor mode
+
+The following code snipped can be used in Java applications to create the graphical user interface of the VisualSceneMaker. The needed parameter `file` should point to a VisualSceneMaker project directory.
+
+```java
+// Get the singelton editor instance
+final EditorInstance sEditor = EditorInstance.getInstance();
+// Get an editor project from file
+sEditor.openProject(file);
+// Show the singelton editor instance
+sEditor.setVisible(true);
+```
+
+### VisualSceneMaker Runtime mode
+
+This code snippet can be used in order to execute an existing Sceneflow+Scene model (a project) without the graphical user interface. The needed parameter `file` should point to a VisualSceneMaker project directory.
+
+```java
+// Get an editor project from file
+final RunTimeProject data = new RunTimeProject(file);
+// Get the singelton runtime instance
+final RunTimeInstance sRunTime = RunTimeInstance.getInstance();
+// Launch the runtime with the project
+if (sRunTime.launch(data)) {
+  // Start the runtime with the project
+  if (sRunTime.start(data)) {
+    // Wait until user aborts execution
+    System.err.println("Press Key To Abort ...");
+    // TODO: Stop waiting if execution
+    // has been aborted in another way
+    try {
+      final int in = System.in.read();
+      if (in != -1) {
+        // Aborting the execution now
+      }
+    } catch (final IOException exc) {
+      // Do nothing
+    } finally {
+      // Abort the runtime with the project
+      sRunTime.abort(data);
+      // Unload the project from the runtime
+      sRunTime.unload(data);
+    }
+  }
+}
+```
+
+Compared to the editor mode, the project is registered by `sRunTime.launch(data)` in the VisualSceneMaker runtime for execution. The (obvious) next step is to execute the project by `sRunTime.start(data)`. The projects ends if it gets aborted `sRunTime.abort(data)`. There are methods to `stop`, `pause` and `resume` (see API). In order to cleanup the project is unregistered `sRunTime.unload(data)`.
+
 ## Maintaining the Documentation
 
 We maintain the documentation of Visual Scene Maker through Wiki pages of the main code repository (<https://github.com/SceneMaker/VisualSceneMaker/wiki>).
@@ -72,7 +125,7 @@ The suggested way for adding significant contributions (text, images, and other 
 
 The suggested tool for editing MarkDown is Visual Studio Code (<https://code.visualstudio.com/>) plus the markdownlint extension (<https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint>).
 
-# Additional resources
+## Additional resources
 
 - [SceneMaker Master's Thesis (2009)](resources/Scenemaker\-Msc\-Thesis\-Mehlmann.pdf)
   - contains overview of the architecture and the motivation behind certain design choices
