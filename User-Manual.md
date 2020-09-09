@@ -6,9 +6,7 @@
 - Download the current release version of Visual Scene Maker from [here](https://github.com/SceneMaker/VisualSceneMaker/releases), in form of a `.jar` file.
 - You can execute the Visual Scene Maker by double-clicking on the `.jar` file. If that doesn't work, you can also start it from a terminal. Open a terminal, navigate to the folder containing the downloaded file, and enter the command `java -jar VisualSceneMaker-4.0.1.jar`.
 
-
 ## Tutorials
 
 You can find a number of tutorials on the Visual Scene make web site:
 <http://scenemaker.dfki.de/tutorial.html>
-
