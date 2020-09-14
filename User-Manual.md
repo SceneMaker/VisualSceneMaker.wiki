@@ -8,5 +8,9 @@
 
 ## Tutorials
 
-You can find a number of tutorials on the Visual Scene make web site:
+- [Basic Tutorial](Basic-Tutorial)
+
+
+
+A number of outdated tutorials can be found on the Visual SceneMaker web site:
 <http://scenemaker.dfki.de/tutorial.html>
