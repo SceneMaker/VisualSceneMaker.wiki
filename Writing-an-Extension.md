@@ -42,6 +42,32 @@ The methods launch and unload will be called when the extension is started. Use 
 The execute method will be called when your plugin gets activated by the scenescript. The passed activity will provide `getName()` and `getActor()` which will return which activity has been activated and which character(instance of your extension) has activated it.
 TODO more information about the activities
 
+## Plgin available fields
+
+From the `ActivityExecutor` you have access to a couple of useful members:
+
+```java
+    // The runtime player
+    protected final RunTimePlayer mPlayer;
+    // The activity scheduler
+    protected final ActivityScheduler mScheduler;
+```
+
+In adition, since `ActivityExecutor` is subclass of `RunTimePlugin`, you can also access:
+
+```java
+    // The system logger
+    protected final LOGDefaultLogger mLogger = ... ;
+    // The runtime project
+    protected final RunTimeProject mProject;
+    // The plugin's name
+    protected final PluginConfig mConfig;
+```
+
+E.g., for logging stuff on the console, you can use:
+
+    mLogger.{message | success | warning | failure} ()
+
 ## Hello World Extension
 
 _This section is a copy from the <http://scenemaker.dfki.de> site and must be rewieved._
