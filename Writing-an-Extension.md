@@ -42,7 +42,7 @@ The methods launch and unload will be called when the extension is started. Use 
 The execute method will be called when your plugin gets activated by the scenescript. The passed activity will provide `getName()` and `getActor()` which will return which activity has been activated and which character(instance of your extension) has activated it.
 TODO more information about the activities
 
-## Plgin available fields
+## Plugin available fields
 
 From the `ActivityExecutor` you have access to a couple of useful members:
 
