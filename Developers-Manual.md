@@ -37,7 +37,7 @@ To keep the console output clean VSM does not ouput all log messages by default.
 
 ## Writing an Extension for Visual Scene Maker
 
-For instructions on how to write an extension, please see the dedicated manual: [Writing an Extension](Writing-an-Extension.md)
+For instructions on how to write an extension, please see the dedicated manual: [Writing an Extension](Writing-an-Extension)
 
 ## Building a new release
 
