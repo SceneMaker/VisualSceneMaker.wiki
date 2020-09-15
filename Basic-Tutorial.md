@@ -44,7 +44,7 @@ Confirm the dialog. You will now see the variable in the upper-left corner.
 
 The desired behavior of our system is to increment a variable every second, and then transition to the node `N2` once the value of the variable exceeds some threshold.
 
-How can increment our variable in a fixed time step? Every node can be associated with a sequence of commands in the ?? language. TODO Upon entering a node, these commands are executed sequentially. They can e.g. change the value of a variable, or play scenes or actions (described later, see TODO link).
+How can we increment our variable in a fixed time step? Every node can be associated with a sequence of commands in the ?? language. TODO Upon entering a node, these commands are executed sequentially. They can e.g. change the value of a variable, or play scenes or actions (described later, see TODO link).
 
 You can open the command editor by right-clicking on node `N1` and selecting the `Add Command Execution` option. We want to increment the value of our variable `x`. To do so, we can enter the expression `x = x+1`, which can be read as "the value of the variable named x becomes the current value of the variable named x plus one".
 
