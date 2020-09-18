@@ -37,10 +37,43 @@ public class test extends ActivityExecutor {
 }
 ```
 
-The methods launch and unload will be called when the extension is started. Use them to set up any background services you may need, such as network connections, external programs to communicate with or sensors.
+The method `launch()` is called when a project is started (e.g., users click _play_ in the GUI). Use it to set up any background services you may need, such as network connections, external programs to communicate with or sensors.
 
-The execute method will be called when your plugin gets activated by the scenescript. The passed activity will provide `getName()` and `getActor()` which will return which activity has been activated and which character(instance of your extension) has activated it.
+The method `unload()` is invoked when a project is stopped (e.g., users click _stop_ in the GUI). Use it to free any resource you eventually allocated with _launch_.
+
+The method `execute()` is called when your plugin gets activated by the scenescript. The `activity` parameter will provide `getName()` and `getActor()` which will return which activity has been activated and which character (instance of your extension) has activated it.
 TODO more information about the activities
+
+## Execution dynamics
+
+The method execute is invoked one or more times when a sentence is found inside a scene.
+
+For example, consider:
+
+```
+scene @@ SceneBye
+Anna: Bye [playAnim anim=wave]. Stay well, and hope to see [playAnim anim=point_forward] you soon.
+```
+
+1. The sentence is broken at punctuations and `execute()`called for each fragment.
+
+   For example, with the previous sentence, the `execute`would be invoked **three** times and the following code:
+
+   ```java
+   public void execute(AbstractActivity activity) {
+       mLogger.message("Agent '" + activity.getActor() + "' said: " + activity.getText());
+   }
+   ```
+
+   would print:
+
+   ```text
+   Agent Anna said: Bye $7.
+   Agent Anna said: Stay well,
+   Agent Anna said: and hope to see $8 you soon.
+   ```
+
+As you can see, every accurrence of a command `[...]` has been substituted with a marker, whose format is decided in the `String marker(long id)` method. Every time a command is found, VSM invokes the marker with an incremental `id`.
 
 ## Plugin available fields
 
@@ -68,9 +101,12 @@ E.g., for logging stuff on the console, you can use:
 
     mLogger.{message | success | warning | failure} ()
 
+
+
+
 ## Hello World Extension
 
-_This section is a copy from the <http://scenemaker.dfki.de> site and must be rewieved._
+_This section is a copy from the <http://scenemaker.dfki.de> site and must be reviewed._
 
 VisualScene Maker allows programmers to extend its functionality by creating new extensions. These extensions can range from simply printing a text in the console, to adding behavior to a robot.
 
@@ -106,7 +142,7 @@ Note: If your extension does not rely on any external application, the methods `
 
 ## Creating an Echo extension
 
-_This section is a copy from the <http://scenemaker.dfki.de> site and must be rewieved._
+_This section is a copy from the <http://scenemaker.dfki.de> site and must be reviewed._
 
 In this tutorial you will create your first extension. This extension is quite simple, it basically outputs on the console everything what the agent says.
 Let's beging!
@@ -224,7 +260,7 @@ Congratulations! You have just finished your first VisualScene Maker extension.
 
 ## Autocompletion
 
-_This section is a copy from the <http://scenemaker.dfki.de> site and must be rewieved._
+_This section is a copy from the <http://scenemaker.dfki.de> site and must be reviewed._
 
 Since the last releases, VSM supports the autocompletion feature within the scene script editor window. This feature is not available for all extensions. To activate it, it is neccesary to indicate that the extension supports autocompletation and it is also mandatory to provide a method with all the available options.
 
@@ -301,7 +337,7 @@ public class ExportAnimations implements ExportableCompletion {
 
 ## How to show the parameters of a extension in the property editor
 
-_This section is a copy from the <http://scenemaker.dfki.de> site and must be rewieved._
+_This section is a copy from the <http://scenemaker.dfki.de> site and must be reviewed._
 
 
 VSM supports to list all the parameters(properties) of a plugin in the property editor, which makes it convenient for users to set the values of required parameters. 
