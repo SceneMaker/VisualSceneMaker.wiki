@@ -93,7 +93,7 @@ In adition, since `ActivityExecutor` is subclass of `RunTimePlugin`, you can als
     protected final LOGDefaultLogger mLogger = ... ;
     // The runtime project
     protected final RunTimeProject mProject;
-    // The plugin's name
+    // The plugin's configuration
     protected final PluginConfig mConfig;
 ```
 
@@ -335,13 +335,15 @@ public class ExportAnimations implements ExportableCompletion {
 }
 ```
 
-## How to show the parameters of a extension in the property editor
+## How to show the parameters of an extension in the property editor
 
 _This section is a copy from the <http://scenemaker.dfki.de> site and must be reviewed._
 
 
 VSM supports to list all the parameters(properties) of a plugin in the property editor, which makes it convenient for users to set the values of required parameters. 
 In this tutorial we will use the plugin "ReetiExecutor" as an example to introduce how to achieve this function.
+
+In principle, in order to expose parameters, a plugin must implement the `ExportableProperties` and of course implement its methods. in practice, to avoid cluttering the code of the main Plugin class, it is more practical to create a new class containing all the definitions of the properties, and then bridge to it.
 
 The interface ExportableProperties contains the methods to provide the properties of the decive and the properties of the agent, which needs to be implemented by our plugin.
 
@@ -502,3 +504,19 @@ public class ReetiProjectProperty implements ExportableProperties {
 After that, we can find "lhost" in the list of the combobox.
 
 ![Property Selection](images/extensions/lhostInCombobox.png)
+
+The properites set in the GUI can be accessed by the plugin through the `mConfig` field of the super class.
+
+```java
+public class ReetiExecutor extends ActivityExecutor implements ExportableProperties {
+
+    // ...
+
+    @Override
+    public void launch() {
+
+        String listening_hostname = mConfig.getProperty("lhost") ;
+
+        // ...
+    }
+```
