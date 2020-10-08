@@ -25,6 +25,7 @@ In case of a java.lang.UnsupportedClassVersionError upon importing the project t
 ### Running with extended logging
 
 To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are:
+
 - OFF
 - SEVERE
 - WARNING
