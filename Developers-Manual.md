@@ -25,6 +25,7 @@ In case of a java.lang.UnsupportedClassVersionError upon importing the project t
 ### Running with extended logging
 
 To keep the console output clean VSM does not ouput all log messages by default. The log level can be increased for Debugging via the environment variable `LOG_LEVEL`. Available options are:
+
 - OFF
 - SEVERE
 - WARNING
@@ -37,7 +38,7 @@ To keep the console output clean VSM does not ouput all log messages by default.
 
 ## Writing an Extension for Visual Scene Maker
 
-For instructions on how to write an extension, please see the dedicated manual: [Writing an Extension](Writing-an-Extension.md)
+For instructions on how to write an extension, please see the dedicated manual: [Writing an Extension](Writing-an-Extension)
 
 ## Building a new release
 
