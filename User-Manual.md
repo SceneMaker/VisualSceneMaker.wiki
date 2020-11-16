@@ -9,8 +9,7 @@
 ## Tutorials
 
 - [Basic Tutorial](Basic-Tutorial)
-
-
+- [EmmA WebGUI Documentation](EmmA-WebGUI-Documentation)
 
 A number of outdated tutorials can be found on the Visual SceneMaker web site:
 <http://scenemaker.dfki.de/tutorial.html>
