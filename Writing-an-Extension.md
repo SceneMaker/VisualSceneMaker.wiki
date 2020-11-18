@@ -4,7 +4,33 @@ This sub-section of the developer's manual is dedicated on how to write extensio
 
 ## Basics
 
-To create an extension for VSM please create a new gradle subproject in `plugins`, add it to `settings.gradle` (`include 'plugins:<name>'`) and `build.gradle` (in dependencies: `compile project(":plugins:<yourname>")`). This is important to track dependencies, as extensions can introduce a lot of dependencies to the project.
+To create an extension for VSM please create a new gradle subproject in `plugins`.
+Creating a sub-project means creating subdirectory `<pluginname>` and adding a `build.gradle` file, as for example:
+
+```
+plugins {
+    id 'java'
+}
+
+group 'de.dfki'
+version '4.0.1'
+
+sourceCompatibility = 1.8
+
+repositories {
+    mavenCentral()
+}
+dependencies {
+    testCompile group: 'junit', name: 'junit', version: '4.12'
+    compile project(":core")
+    compile project(":plugins:extensionAPI")
+
+    // https://mvnrepository.com/artifact/org.json/json
+    compile group: 'org.json', name: 'json', version: '20171018'
+}
+```
+
+Then, add it to `settings.gradle` (`include 'plugins:<pluginname>'`) and `build.gradle` (in dependencies: `compile project(":plugins:<pluginname>")`). This is important to track dependencies, as extensions can introduce a lot of dependencies to the project.
 
 Inside your subproject create a class that extends the class `ActivityExecutor`. Your IDE or compiler will ask you to implement the following methods.
 
