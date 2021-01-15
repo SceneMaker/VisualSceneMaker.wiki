@@ -40,6 +40,8 @@ To keep the console output clean VSM does not ouput all log messages by default.
 
 For instructions on how to write an extension, please see the dedicated manual: [Writing an Extension](Writing-an-Extension)
 
+We also have a page dedicated on how to write an extension to read data from the Social Signal Interpretation (SSI, <https://hcm-lab.de/projects/ssi/>) tool from the University of Augsburg. See here: [Writing an SSI plugin](Writing-an-SSI-plugin)
+
 ## Building a new release
 
 - Update the version of the release in:
