@@ -10,20 +10,22 @@ We show a project using a keyboard input to interrupt a running project and rest
 
 First, open a project and load the `KeyRunTimePlugin`, and add an instance for that device, as in the following image.
 
-...
+![Setup the keyboard plugin](images/panic_reset_tutorial/PluginSetup.png)
+
 
 ## Project Configuration
 
 Setup a project using the structure depicted in this image.
 
-...
+![The top level default project](images/panic_reset_tutorial/DefaultProject.png)
+
 
 Remember to set the variable `PressedKey` as property of the _top level_ project (not in a state). This variable will be set by the KeyRunTimePlugin with the value of the last key pressed on the keyboard.
 
 The squared state is a super node.
 You can double click on the super node to enter it. Here, you can edit whatever your want. As a simple delayed loop.
 
-...
+![The dummy subproject](images/panic_reset_tutorial/SubProject.png)
 
 Notice the top bar showing the path `default --> ProjectContainer` which help you in keeping track of your edit location.
 
