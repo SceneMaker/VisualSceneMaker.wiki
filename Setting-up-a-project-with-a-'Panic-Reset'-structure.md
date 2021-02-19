@@ -1,8 +1,8 @@
 ## How to configure a project with a reset loop
 
-In this small tutorial we show how to structure a project in order to support a _high_priority_ reset event.
+In this small tutorial we show how to structure a project in order to support a _High Priority_ reset event.
 
-The idea is to take advantage of **Super Nodes** and **Interruptive Edges**.
+We take advantage of **Super Nodes** and **Interruptive Edges**.
 
 ## Project Settings
 
@@ -27,7 +27,7 @@ You can double click on the super node to enter it. Here, you can edit whatever 
 
 ![The dummy subproject](images/panic_reset_tutorial/SubProject.png)
 
-Notice the top bar showing the path `default --> ProjectContainer` which help you in keeping track of your edit location.
+Notice the top bar showing the path `default --> ProjectContainer`, which helps you in keeping track of your edit location.
 
 ## Explanation
 
