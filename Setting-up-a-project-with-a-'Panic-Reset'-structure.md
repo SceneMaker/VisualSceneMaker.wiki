@@ -33,6 +33,6 @@ Notice the top bar showing the path `default --> ProjectContainer`, which helps 
 
 The idea is to setup your project inside the Super Node `ProjectContainer`. Whenever the user pressed `P` (panic!) we interrupt the sub-project (all state activations are cancelled) and loop to the start again.
 The `KeyReleaseDelay` is needed to give time to the user to release the button, as the variable `PressedKey` will be left with the value of the last pressed key.
-In the next state `RecoverFromPain`, first of all we reset the `PressedKey` variable, then we can do whatever we need to breath out (Thanks to the delay), and finally jump back to the starting node.
+In the next state `RecoverFromPain`, first of all we reset the `PressedKey` variable, then we can do whatever we need to breath out (thanks to the Timeout Edge), and finally jump back to TheStart node.
 
-If, instead of a `PressedKey` you activate the interruption with another type of event (as an external _panic red button_) , you might not need the extra _delay_ and use one node less.
+If, instead of a `PressedKey`, you activate the interruption with another type of event (as an external _panic red button_), you might not need the extra _key release delay_ and use one less node.
