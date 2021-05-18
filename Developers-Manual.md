@@ -17,9 +17,13 @@ The VSM uses `gradle` as its build tool. In the project root folder, you can fin
 
 ### Troubleshooting
 
-In case of a java.lang.UnsupportedClassVersionError upon importing the project the Gradle JVM needs to be set to Java 11 under Gradle settings: `Preferences... -> Build, Execution, Deployment --> Build Tools -> Gradle -> Gradle JVM`.
+- If, while opening a project, you get a message related to `CUPS`, caused by `java.lang.ClassNotFoundException: de.dfki.vsm.model.scenescript.CUP$ScriptParser$actions`, it is because the parser generation has not been run yet. This is a flaw in the building/running procedure. See [Issue 216](https://github.com/SceneMaker/VisualSceneMaker/issues/216).
+  - As a workaround solution, run in order the following gradle tasks:
+    - `build clean`
+    - `build classes`
+- In case of a java.lang.UnsupportedClassVersionError upon importing the project the Gradle JVM needs to be set to Java 11 under Gradle settings: `Preferences... -> Build, Execution, Deployment --> Build Tools -> Gradle -> Gradle JVM`.
 
-![grade settings](images/GradleSettings.jpg)
+  ![grade settings](images/GradleSettings.jpg)
 
 
 ### Running with extended logging
