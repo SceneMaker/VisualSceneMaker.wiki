@@ -15,6 +15,8 @@ The VSM uses `gradle` as its build tool. In the project root folder, you can fin
 - In IntelliJ you can launch VSM from the `Scenemaker3 main` method. You can navigate to the class and click the green arrow next to the method. The run configuration should look like this.
 ![running from the editor](images/intellij_launch.png)
 
+- In the VM options you might want to add a `-ea` in order to enable assertions check.
+
 ### Troubleshooting
 
 - If, while opening a project, you get a message related to `CUPS`, caused by `java.lang.ClassNotFoundException: de.dfki.vsm.model.scenescript.CUP$ScriptParser$actions`, it is because the parser generation has not been run yet. This is a flaw in the building/running procedure. See [Issue 216](https://github.com/SceneMaker/VisualSceneMaker/issues/216).
