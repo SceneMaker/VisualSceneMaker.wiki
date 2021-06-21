@@ -10,6 +10,8 @@
 
 - [Basic Tutorial](Basic-Tutorial)
 - [EmmA WebGUI Documentation](EmmA-WebGUI-Documentation)
+- [Managing Keypresses for Interactive Scene Flow](Native-Input)
+- [Manage a "Panic": interrupting a scene with key a press](Panic-Reset)
 
 A number of outdated tutorials can be found on the Visual SceneMaker web site:
 <http://scenemaker.dfki.de/tutorial.html>
