@@ -12,7 +12,7 @@ The VSM uses `gradle` as its build tool. In the project root folder, you can fin
 
 ## Running from within the editor
 
-- In IntelliJ you can launch VSM from the `Scenemaker3 main` method. You can navigate to the class and click the green arrow next to the method. The run configuration should look like this.
+- In IntelliJ you can launch VSM from the `Scenemaker3.main()` method. You can navigate to the class (`src/main/java/de/dfki/vsm/`) and click the green arrow next to the method. The run configuration should look like this.
 ![running from the editor](images/intellij_launch.png)
 
 - In the VM options you might want to add a `-ea` in order to enable assertions check.
@@ -23,7 +23,7 @@ The VSM uses `gradle` as its build tool. In the project root folder, you can fin
   - As a workaround solution, run in order the following gradle tasks:
     - `build clean`
     - `build classes`
-- In case of a java.lang.UnsupportedClassVersionError upon importing the project the Gradle JVM needs to be set to Java 11 under Gradle settings: `Preferences... -> Build, Execution, Deployment --> Build Tools -> Gradle -> Gradle JVM`.
+- In case of a java.lang.UnsupportedClassVersionError upon importing the project the Gradle JVM needs to be set to Java 11 under Gradle settings: Menu `IntelliJ Idea -> Preferences... -> Build, Execution, Deployment --> Build Tools -> Gradle -> Gradle JVM`.
 
   ![grade settings](images/GradleSettings.jpg)
 
