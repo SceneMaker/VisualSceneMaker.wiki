@@ -25,6 +25,8 @@ Creating a sub-project means creating subdirectory `<pluginname>` with the follo
                       ... other java files
 ```
 
+(Pssst! Use this: `mkdir -p src/main/java/de/dfki/vsm/xtension/`)
+
 where the `build.gradle` file looks like:
 
 ```
