@@ -37,7 +37,9 @@ plugins {
 group 'de.dfki'
 version '4.0.1'
 
-sourceCompatibility = 1.8
+sourceCompatibility = 11
+// But if you develop a plugin that has to run also on Android, use this:
+// sourceCompatibility = 1.8
 
 repositories {
     mavenCentral()
