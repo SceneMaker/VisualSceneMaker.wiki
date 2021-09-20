@@ -47,17 +47,17 @@ repositories {
 dependencies {
     //
     // These are always needed
-    testCompile group: 'junit', name: 'junit', version: '4.12'
-    compile project(":core")
+    testImplementation group: 'junit', name: 'junit', version: '4.12'
+    implementation project(":core")
 
     //
     // Other dependencies
     // https://mvnrepository.com/artifact/org.json/json
-    compile group: 'org.json', name: 'json', version: '20171018'
+    implementation group: 'org.json', name: 'json', version: '20171018'
 }
 ```
 
-Then, add entries to `settings.gradle` (`include 'plugins:<pluginname>'`) and `build.gradle` (in dependencies: `compile project(":plugins:<pluginname>")`). This is important to track dependencies, as extensions can introduce a lot of dependencies to the project.
+Then, add entries to `settings.gradle` (`include 'plugins:<pluginname>'`) and `build.gradle` (in dependencies: `implementation project(":plugins:<pluginname>")`). This is important to track dependencies, as extensions can introduce a lot of dependencies to the project.
 
 Inside your subproject create a class that extends the class `ActivityExecutor`. Your IDE or compiler will ask you to implement the following methods.
 
