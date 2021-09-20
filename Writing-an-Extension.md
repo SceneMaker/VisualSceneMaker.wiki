@@ -95,6 +95,18 @@ The method `unload()` is invoked when a project is stopped (e.g., users click _s
 The method `execute()` is called when your plugin gets activated by the scenescript. The `activity` parameter will provide `getName()` and `getActor()` which will return which activity has been activated and which character (instance of your extension) has activated it.
 TODO more information about the activities
 
+### RunTime plugins
+
+There is also the possibility to define `RunTimePlugins` (which is the superclass of `ActivityExecutor`). This kind of plugin must implement all of the above method with the exception of `execute`.
+It means, that this plugin is not reactive to Agents' actions.
+This kind of plugin is normally used to implement other kind of communication mechanisms (keyboard listeners, network listeners, ...) which can anyway still read and set project variables at run time.
+
+Example:
+
+    public final class KeyRunTimePlugin extends RunTimePlugin implements ExportableProperties, ExportableCompletion {
+        ...
+    }
+
 ## Execution dynamics
 
 The method execute is invoked one or more times when a sentence is found inside a scene.
