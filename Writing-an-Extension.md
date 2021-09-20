@@ -97,9 +97,9 @@ TODO more information about the activities
 
 ### RunTime plugins
 
-There is also the possibility to define `RunTimePlugins` (which is the superclass of `ActivityExecutor`). This kind of plugin must implement all of the above method with the exception of `execute`.
-It means, that this plugin is not reactive to Agents' actions.
-This kind of plugin is normally used to implement other kind of communication mechanisms (keyboard listeners, network listeners, ...) which can anyway still read and set project variables at run time.
+There is also the possibility to define plugins by extending class `RunTimePlugin` (which is the superclass of `ActivityExecutor`). This kind of plugin must implement all of the above methods with the exception of `execute()`.
+It means that RunTime plugins are not reactive to Agents' actions.
+This kind of plugins are normally used to implement other kind of communication mechanisms (keyboard listeners, network listeners, ...) which can still read and set project variables at run time, but do not need the presence of agents.
 
 Example:
 
