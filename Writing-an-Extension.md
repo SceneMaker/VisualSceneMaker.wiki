@@ -11,6 +11,7 @@ Creating a sub-project means creating subdirectory `<pluginname>` with the follo
 /plugins/
   pluginname/
     build.gradle
+    lib/
     src/
       main/
         java/
@@ -48,12 +49,16 @@ dependencies {
     //
     // These are always needed
     testImplementation group: 'junit', name: 'junit', version: '4.12'
+    implementation project(":plugins:extensionAPI")
     implementation project(":core")
 
     //
     // Other dependencies
     // https://mvnrepository.com/artifact/org.json/json
     implementation group: 'org.json', name: 'json', version: '20171018'
+
+    // If the dependency is a jar, put it in a `lib` directory under the plugin folder
+    implementation files("lib/morestuff.jar")
 }
 ```
 
