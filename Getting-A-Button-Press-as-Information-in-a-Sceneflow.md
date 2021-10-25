@@ -1,4 +1,4 @@
-The objective is display a GUI button during an interaction with an virtual agent. The button press then could be used with the the Sceneflow to trigger an reaction of some sort.
+The objective is to display a GUI button during an interaction with an virtual agent and get the information that this button has been pressed into the scene flow. The button press then could be used with the the Sceneflow to trigger an reaction of some sort.
 
  
 ## 1. In the project.xml and the class GUIExecutor and git it a name, e.g. "GUIManager". Then, add below a button feature to the list the GUIManager features.
