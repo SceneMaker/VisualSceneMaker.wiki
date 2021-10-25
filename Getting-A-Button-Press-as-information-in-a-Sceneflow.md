@@ -1,4 +1,7 @@
- ## 1. If project.xml in your model consist of "GUIManager" add below feature to the list of your features.
+The objective is display a GUI button during an interaction with an virtual agent. The button press then could be used with the the Sceneflow to trigger an reaction of some sort.
+
+ 
+## 1. If project.xml in your model consist of "GUIManager" add below feature to the list of your features.
 
 ```xml
 <Plugin type="device" name="GUIManager" class="de.dfki.vsm.xtension.gui.GUIExecutor" load="true">
