@@ -27,6 +27,7 @@ Now you have created a button property in project protect property manager. It i
 3. Enter these commands: 
 ```userInput = ""```
 ```PlayAction("[Okay show]") ```
+Initialize the userInput variable which will store the action value. Then PlayAction will execute the command to show the button
 4. Then create another super node (i.e S7) and connect N10 to S7. S7 is a waiting state in the automata, meaning inside the super node create a basic node with a self connected node with a timeout edge (i.e 1000ms). This will loop in until the exit condition is met. 
 5. Create another node (i.e N14) and then connect S7 with this node with an Interruptive edge and add the exit condition as: ```userInput == "Approval"```
 6. Add N14 a command Execution by clicking + under "Edit Command Execution" and enter ```PlayAction("[Okay hide]")```
