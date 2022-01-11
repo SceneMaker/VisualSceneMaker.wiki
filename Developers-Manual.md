@@ -136,7 +136,9 @@ The suggested tool for editing MarkDown is Visual Studio Code (<https://code.vis
 
 ## Additional resources, Papers
 
-- First published [SceneMaker concepts](resources/SceneMakerConcepts.pdf)
+- First published [SceneMaker concepts (2003)](resources/SceneMakerConcepts.pdf)
+  - describes the separation of content and flow for interactive presentations with agents
+  - contains an overview of the general modeling concepts
 
 - [SceneMaker Master's Thesis (2009)](resources/Scenemaker\-Msc\-Thesis\-Mehlmann.pdf)
   - contains overview of the architecture and the motivation behind certain design choices
