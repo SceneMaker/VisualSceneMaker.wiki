@@ -134,7 +134,9 @@ The suggested way for adding significant contributions (text, images, and other 
 
 The suggested tool for editing MarkDown is Visual Studio Code (<https://code.visualstudio.com/>) plus the markdownlint extension (<https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint>).
 
-## Additional resources
+## Additional resources, Papers
+
+- First published [SceneMaker concepts](resources/SceneMakerConcepts.pdf)
 
 - [SceneMaker Master's Thesis (2009)](resources/Scenemaker\-Msc\-Thesis\-Mehlmann.pdf)
   - contains overview of the architecture and the motivation behind certain design choices
