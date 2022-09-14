@@ -13,9 +13,13 @@ The VSM uses `gradle` as its build tool. In the project root folder, you can fin
 ## Running from within the editor
 
 - In IntelliJ you can launch VSM from the `Scenemaker3.main()` method. You can navigate to the class (`src/main/java/de/dfki/vsm/`) and click the green arrow next to the method. The run configuration should look like this.
-![running from the editor](images/intellij_launch.png)
+![running from the editor](images/IntelliJ_runFromSources.png)
 
-- In the VM options you might want to add a `-ea` in order to enable assertions check.
+- And an example from IntelliJ 2022.
+![running from the editor IntelliJ 2022](images/IntelliJ-2022_runFromSources.png)
+
+
+- In the VM options you might want to add a `-ea` in order to enable assertions check (`Modify options -> Add VM options -> -ea`)
 
 ### Troubleshooting
 
